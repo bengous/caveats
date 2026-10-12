@@ -193,9 +193,9 @@ docker run --env TYPESAFE_API_KEY --env CAVEATS_API_TOKEN -p 4321:4321 caveats
 the shell history. Without `CAVEATS_API_TOKEN` the container exits with code 2. Without `TYPESAFE_API_KEY` it runs,
 and every report says `not-judged` with the reason `disabled`.
 
-- Runtime base: `oven/bun:1.4.2-distroless`, pinned by digest: no shell, no package manager. It runs `src/cli.ts`
+- Runtime base: `oven/bun:1.4.3-distroless`, pinned by digest: no shell, no package manager. It runs `src/cli.ts`
   with production dependencies only.
-- Build stage: `oven/bun:1.4.2-slim`, `bun install --frozen-lockfile --production`.
+- Build stage: `oven/bun:1.4.3-slim`, `bun install --frozen-lockfile --production`.
 - User `65532:65532`, the distroless `nonroot`. The application files stay owned by root.
 - `.dockerignore` is an allowlist: `package.json`, `bun.lock`, `src/`, `ui/`. `.env`, `spike/`, `test/`, `dist/` and
   `.git` never enter the build context.

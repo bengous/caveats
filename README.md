@@ -18,7 +18,7 @@ Detecting hidden text is the easy part. The failure is what comes next: a flag t
 
 ## Quick start
 
-Requires [Bun](https://bun.com) (tested with 1.4.2).
+Requires [Bun](https://bun.com) (tested with 1.4.3).
 
 ```sh
 bun install
